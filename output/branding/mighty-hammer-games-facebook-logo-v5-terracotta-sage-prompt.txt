@@ -1,0 +1,8 @@
+Edited using the built-in image_gen tool.
+
+Use case: precise-object-edit
+Asset type: Facebook profile logo for Mighty Hammer Games.
+Input image 1: edit target, the approved thin-line hammer outline with a gamepad inside the head.
+Primary request: change ONLY the line colors to distinguish the hammer from the gamepad.
+Color changes: recolor the entire outer hammer contour, both head and handle, to a warm muted terracotta approximately #B5684D. Recolor the entire inner gamepad contour, D-pad outline, and both round button outlines to a calm, moderately deep sage green approximately #64836B. These two colors should be clearly distinct and readable against the existing warm cream background.
+Invariants: preserve the exact logo design, geometry, tilt, composition, scale, position, line thickness, rounded corners, and cream background. Keep every interior area cream. Keep the thin outline-only style. No fills, no new symbols, no added text or borders, no shadows, no new texture or gradients. The hammer remains terracotta throughout; the gamepad and all its controls remain sage green throughout. Deliver one finished square logo image.

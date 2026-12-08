@@ -1,0 +1,11 @@
+Generated using the built-in image_gen tool.
+
+Use case: logo-brand
+Asset type: finished Facebook profile logo for Mighty Hammer Games, square 1:1.
+Primary request: a second logo concept with more character and craftsmanship, still cozy and approachable. The previous concept was too simple and looked like a plain rounded game controller on a stick. Make this feel like a memorable small game studio identity, with a clearly recognizable hammer silhouette.
+Subject: a charming chunky wooden fantasy crafting mallet, shown in gentle three-quarter view and tilted slightly. A broad honey-colored wooden head with clearly visible striking ends, subtly beveled corners, a little tasteful carved wood grain, and a short stout handle wrapped in muted sage-green fabric. A small carved game-controller emblem sits neatly in the front face of the wooden head; keep it secondary to the hammer itself. One soft four-point glint beside the head gives a hint of playful magic.
+Style: premium hand-painted casual-game emblem, softly sculpted forms, restrained illustration detail, smooth matte shading and warm light. A crafted, tactile, welcoming appearance with strong visual identity. More developed and expressive than a flat icon, but composed enough to function as a logo.
+Palette: warm honey wood, muted sage fabric, deep cocoa accents, and a clean solid warm ivory background.
+Composition: one cohesive centered hammer mark, occupying about 68 percent of a square canvas; keep every element safely inside a circular profile crop. Bold readable silhouette at small size. No surrounding scenery or decorative frame.
+Text: none. No wordmark or initials.
+Avoid: controller-shaped hammer head, generic green rounded rectangle, photorealism, aggressive weapons, metal spikes, neon, glossy plastic, elaborate shields, big borders, busy props, excessive wood grain, ornate patterns, scenery, mockups, watermarks.

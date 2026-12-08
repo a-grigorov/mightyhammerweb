@@ -1,0 +1,12 @@
+Generated using the built-in image_gen tool.
+
+Use case: logo-brand
+Asset type: finished Facebook profile logo for "Mighty Hammer Games".
+Primary request: a simple, cozy, distinctive hammer logo for a friendly mobile game studio.
+Design: one compact, softly rounded upright mallet, tilted very slightly for a playful feel. Broad rounded sage-green hammer head, a short honey-colored wooden handle, warm dark-brown contours. Integrate a small cream D-pad and two simple cream round buttons into the hammer head as a subtle game-controller cue. Use bold, clean, easy-to-read shapes and a welcoming handcrafted sensibility. Keep the construction extremely simple, with no unnecessary decorative elements.
+Style/medium: polished flat vector-style brand mark, solid colors, crisp smooth edges, balanced negative space, professional logo design.
+Color palette: warm ivory background, muted sage green, honey ochre, warm cocoa brown.
+Composition/framing: square 1:1 canvas, one large centered symbol occupying about 65 percent of the canvas, ample safe space for a circular Facebook crop. Deliver the actual finished logo image, not a presentation board or product mockup.
+Text: none. No initials, no wordmark.
+Constraints: instantly readable at small avatar size, a strong single silhouette, friendly and cozy.
+Avoid: gradients, 3D rendering, gloss, metal, bevels, neon, elaborate shields, outer badges, scenery, extra objects, ornate borders, shadows, texture, watermarks.

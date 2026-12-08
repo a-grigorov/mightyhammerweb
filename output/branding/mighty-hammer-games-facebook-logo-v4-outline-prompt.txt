@@ -1,0 +1,11 @@
+Generated using the built-in image_gen tool.
+
+Use case: logo-brand
+Asset type: finished Facebook profile logo for Mighty Hammer Games.
+Primary request: a thin line-art hammer logo with a clearly visible gamepad incorporated into the hammer head. The user wants an outline, not a filled silhouette, and wants the gamepad back.
+Design: a recognizable softly rounded mallet, with a broad horizontal head and a short wooden-handle shape beneath it. Draw only the outer contour in one clean, thin, consistent warm cocoa-brown line. The head and handle interiors remain the same warm cream as the background. Place a small simple gamepad outline centered inside the hammer head, with a D-pad on the left and two tiny circular buttons on the right. The gamepad must be unmistakable and the overall outer silhouette must still read as a hammer. Use balanced, softly rounded geometry and a gently playful slight tilt.
+Style: refined minimal monoline logo, vector-like crisp line work, rounded line caps and joins, cozy and approachable. Thin elegant strokes, approximately 10 to 12 pixels at 1024-pixel canvas width. All lines the same color. No filled hammer, no solid silhouette, no thick border.
+Composition: square 1:1 canvas, one centered mark occupying about 65 percent of the canvas, generous clean margin for a circular Facebook profile crop.
+Palette: warm cocoa-brown lines on a uniform warm ivory background.
+Text: none.
+Constraints: preserve ample clear space between the gamepad and outer hammer contour. No extra symbols. No wood grain, texture, engraving, fabric, ribbon, sparkle, scenery, badge, shadow, gradient, shading, 3D, typography, watermark, or mockup. Deliver the actual logo image.

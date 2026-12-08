@@ -1,0 +1,11 @@
+Generated using the built-in image_gen tool.
+
+Use case: logo-brand
+Asset type: finished silhouette logo for Mighty Hammer Games, suitable for a Facebook profile image.
+Primary request: just a simple, distinctive hammer silhouette with a cozy, friendly feel.
+Subject: one chunky wooden-mallet silhouette, with a broad, softly rounded hammer head and a short slightly curved handle. Tilt the whole mallet gently to create a playful and recognizable shape. Use pleasing proportions and a clean continuous outer contour, with subtle asymmetry for personality. The hammer must be unmistakable and work as a single solid shape.
+Style/medium: flat, single-color silhouette logo, crisp vector-like contours.
+Color: one solid warm dark cocoa brown silhouette on a solid warm ivory background.
+Composition/framing: square 1:1 canvas; one centered mark occupying approximately 65 percent of the canvas, with generous space safe for a circular avatar crop.
+Text: none.
+Constraints: silhouette only. No internal lines, no game-controller emblem, no cutout buttons, no engraving, no texture, no wood grain, no bands, no ribbon, no sparkle, no scenery, no border, no badge, no wordmark. No gradients, shading, highlights, shadows, or 3D. Deliver the actual logo image, not a mockup or presentation.
