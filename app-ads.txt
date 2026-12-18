@@ -21,6 +21,9 @@ ironsrc.com, 28677d505, DIRECT, f06a5f1f2f2e0f65
 # Lanternfolk - Android
 ironsource.com, 2a81698d5, DIRECT, f06a5f1f2f2e0f65
 ironsrc.com, 2a81698d5, DIRECT, f06a5f1f2f2e0f65
+# CatStack - Android
+ironsource.com, 2a814cc95, DIRECT, f06a5f1f2f2e0f65
+ironsrc.com, 2a814cc95, DIRECT, f06a5f1f2f2e0f65
 
 # ---- Unity Ads (separate Game ID per platform) ----
 # Paint World - Android
@@ -38,3 +41,6 @@ unityads.unity3d.com, 3562821, DIRECT, 96cabb5fbdde37a7
 # Lanternfolk - Android
 unity.com, 6246189, DIRECT, 96cabb5fbdde37a7
 unityads.unity3d.com, 6246189, DIRECT, 96cabb5fbdde37a7
+# CatStack - Android
+unity.com, 6246183, DIRECT, 96cabb5fbdde37a7
+unityads.unity3d.com, 6246183, DIRECT, 96cabb5fbdde37a7
