@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 200">
+  <rect width="360" height="200" fill="#ffe6ad"/>
+  <path fill="#f5ab7e" d="M0 0H300C220 7 246 60 160 62S62 159 0 146Z"/>
+  <path fill="#d86b63" d="M0 0H177Q122 13 93 45T0 77Z"/>
+  <path fill="#99c8aa" d="M360 21C314 30 319 95 256 102S194 159 135 155S68 164 27 200H360Z"/>
+  <path fill="#438583" d="M360 99Q321 91 287 152T167 200H360Z"/>
+  <text x="180" y="114" text-anchor="middle" font-family="Nunito,ui-rounded,system-ui,sans-serif"
+        font-size="44" font-weight="900" letter-spacing="-1.8" fill="#432f35"
+        stroke="#fff5df" stroke-width="8" paint-order="stroke" stroke-linejoin="round">Paint World</text>
+</svg>

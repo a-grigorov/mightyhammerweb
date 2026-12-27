@@ -5,20 +5,21 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Lanternfolk – MightyHammer</title>
   <meta name="description" content="Lanternfolk is a cozy idle farm below the world. Grow glowing crops, welcome odd neighbors and let the farm work while you rest. Free on Android." />
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚒️</text></svg>" />
+  <link rel="icon" type="image/svg+xml" href="images/mighty-hammer.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;700;800;900&amp;display=swap" rel="stylesheet" />
   <meta name="color-scheme" content="light dark" />
   <script src="theme.js"></script>
+  <script src="gallery.js" defer></script>
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
 
 <header>
   <div class="wrap">
-    <a class="logo" href="/"><span>⚒</span> MightyHammer</a>
-    <nav>
+    <a class="logo" href="/"><img src="images/mighty-hammer.svg" width="34" height="34" alt="" />MightyHammer</a>
+    <nav aria-label="Main">
       <a href="index.html#games">Games</a>
       <a href="index.html#about">About</a>
       <button class="theme-toggle" type="button" aria-label="Switch theme" hidden>
@@ -29,17 +30,16 @@
   </div>
 </header>
 
-<main>
+<main class="lanternfolk">
 
   <section class="wrap game-hero">
     <div>
       <h1>Lanternfolk</h1>
       <p class="tagline">A cozy idle farm below the world.</p>
-      <p>You followed a draft down the steps of an old root cellar and came out somewhere else: a quiet hollow far below the world, lit by lanterns and glowing mushrooms. Nobody has farmed here in ages, and the folk who live here are hungry. Wick, a small lamplighter spirit, shows you an abandoned plot. The rest is up to you.</p>
       <p>Plant glowing crops, sell them at the market stall, build homes and give everyone the job they love. The farm keeps working while you are away.</p>
       <div class="stores">
         <a class="store" href="https://play.google.com/store/apps/details?id=com.mightyhammer.lanternfolk" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20.5v-17c0-.83 1-.83 1.5-.43l15 8.5c.5.28.5 1.07 0 1.35l-15 8.5C3.5 21.83 3 21.33 3 20.5z"/></svg>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3.5 12.1 12 3 20.6ZM4.2 2.1l12 6.8-3 2.2ZM4.2 21.9l9-9 3 2.2ZM14.4 12l3.1-2.5 3.2 1.8q1.1.7 0 1.4l-3.2 1.8Z"/></svg>
           Google Play
         </a>
       </div>
@@ -47,29 +47,29 @@
     <img class="game-hero-art" src="images/lanternfolk/00-feature.webp" width="1024" height="500" alt="The Lanternfolk neighbors, a vampire, an orc, the hero, a lamplighter spirit, an elf baker, a young dragon and a ghost, standing between a cottage and a market stall" />
   </section>
 
-  <div class="wrap">
-    <div class="reel gallery" role="img" aria-label="Lanternfolk screenshots: the fields, the village, a neighbor's story, away earnings, upgrading a plot, the jobs list, a star earned and choosing your hero">
-      <div class="reel-track">
-        <img src="images/lanternfolk/gallery/01-fields.webp" width="495" height="880" alt="" />
-        <img src="images/lanternfolk/gallery/02-village.webp" width="495" height="880" alt="" />
-        <img src="images/lanternfolk/gallery/03-story.webp" width="495" height="880" alt="" />
-        <img src="images/lanternfolk/gallery/04-welcome-back.webp" width="495" height="880" alt="" />
-        <img src="images/lanternfolk/gallery/05-upgrade.webp" width="495" height="880" alt="" />
-        <img src="images/lanternfolk/gallery/06-jobs.webp" width="495" height="880" alt="" />
-        <img src="images/lanternfolk/gallery/07-star.webp" width="495" height="880" alt="" />
-        <img src="images/lanternfolk/gallery/08-choose-hero.webp" width="495" height="880" alt="" />
-        <!-- same images again, so the loop is seamless -->
-        <img src="images/lanternfolk/gallery/01-fields.webp" width="495" height="880" alt="" aria-hidden="true" />
-        <img src="images/lanternfolk/gallery/02-village.webp" width="495" height="880" alt="" aria-hidden="true" />
-        <img src="images/lanternfolk/gallery/03-story.webp" width="495" height="880" alt="" aria-hidden="true" />
-        <img src="images/lanternfolk/gallery/04-welcome-back.webp" width="495" height="880" alt="" aria-hidden="true" />
-        <img src="images/lanternfolk/gallery/05-upgrade.webp" width="495" height="880" alt="" aria-hidden="true" />
-        <img src="images/lanternfolk/gallery/06-jobs.webp" width="495" height="880" alt="" aria-hidden="true" />
-        <img src="images/lanternfolk/gallery/07-star.webp" width="495" height="880" alt="" aria-hidden="true" />
-        <img src="images/lanternfolk/gallery/08-choose-hero.webp" width="495" height="880" alt="" aria-hidden="true" />
+  <section class="wrap screenshots" aria-labelledby="screenshots-title">
+    <div class="gallery-heading">
+      <h2 id="screenshots-title">Screenshots</h2>
+      <div class="gallery-controls" hidden>
+        <button type="button" aria-label="Previous screenshot" aria-controls="screenshots" disabled>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 6-6 6 6 6"/></svg>
+        </button>
+        <button type="button" aria-label="Next screenshot" aria-controls="screenshots">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+        </button>
       </div>
     </div>
-  </div>
+    <div class="gallery" id="screenshots" tabindex="0" role="group" aria-label="Gameplay screenshots">
+      <img src="images/lanternfolk/gallery/01-fields.webp" width="495" height="880" alt="Glowing crops growing in the fields" loading="lazy" />
+      <img src="images/lanternfolk/gallery/02-village.webp" width="495" height="880" alt="The village and market stall" loading="lazy" />
+      <img src="images/lanternfolk/gallery/03-story.webp" width="495" height="880" alt="A conversation with Puff" loading="lazy" />
+      <img src="images/lanternfolk/gallery/04-welcome-back.webp" width="495" height="880" alt="Harvest earned while away" loading="lazy" />
+      <img src="images/lanternfolk/gallery/05-upgrade.webp" width="495" height="880" alt="Upgrading a crop plot" loading="lazy" />
+      <img src="images/lanternfolk/gallery/06-jobs.webp" width="495" height="880" alt="Assigning jobs to the villagers" loading="lazy" />
+      <img src="images/lanternfolk/gallery/07-star.webp" width="495" height="880" alt="A new star for the village" loading="lazy" />
+      <img src="images/lanternfolk/gallery/08-choose-hero.webp" width="495" height="880" alt="Choosing your hero" loading="lazy" />
+    </div>
+  </section>
 
   <div class="wrap game-page">
 
@@ -97,6 +97,7 @@
 
     <section>
       <h2>Meet the neighbors</h2>
+      <p>You followed a draft down the steps of an old root cellar and came out somewhere else: a quiet hollow far below the world, lit by lanterns and glowing mushrooms. Nobody has farmed here in ages, and the folk who live here are hungry. Wick, a small lamplighter spirit, shows you an abandoned plot. The rest is up to you.</p>
       <div class="cards">
         <div class="card">
           <h3>Wick</h3>
@@ -155,7 +156,7 @@
       <h2>Get Lanternfolk</h2>
       <div class="stores">
         <a class="store" href="https://play.google.com/store/apps/details?id=com.mightyhammer.lanternfolk" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20.5v-17c0-.83 1-.83 1.5-.43l15 8.5c.5.28.5 1.07 0 1.35l-15 8.5C3.5 21.83 3 21.33 3 20.5z"/></svg>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3.5 12.1 12 3 20.6ZM4.2 2.1l12 6.8-3 2.2ZM4.2 21.9l9-9 3 2.2ZM14.4 12l3.1-2.5 3.2 1.8q1.1.7 0 1.4l-3.2 1.8Z"/></svg>
           Google Play
         </a>
       </div>
@@ -171,6 +172,7 @@
   <div class="wrap">
     <span>© 2026 MightyHammer</span>
     <div class="footer-links">
+      <a href="https://www.facebook.com/profile.php?id=61596351950779" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12a10 10 0 1 0-11.56 9.88v-7H7.9V12h2.54V9.8c0-2.5 1.5-3.9 3.79-3.9 1.1 0 2.25.2 2.25.2v2.46h-1.27c-1.25 0-1.65.77-1.65 1.56V12h2.81l-.45 2.88h-2.36v7A10 10 0 0 0 22 12Z"/></svg> Facebook</a>
       <a href="https://www.youtube.com/@mightyhammer4427" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.75 15.02V8.98L15.5 12l-5.75 3.02z"/></svg> YouTube</a>
       <a href="privacy-policy.html">Privacy Policy</a>
     </div>

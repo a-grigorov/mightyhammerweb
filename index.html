@@ -5,10 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>MightyHammer – Mobile Games Studio</title>
   <meta name="description" content="MightyHammer is an indie studio from Ukraine making mobile games for iOS and Android, from relaxing 3D coloring and a cozy idle farm to fast arcade puzzles and helicopter action." />
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚒️</text></svg>" />
+  <link rel="icon" type="image/svg+xml" href="images/mighty-hammer.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;700;800;900&amp;display=swap" rel="stylesheet" />
   <meta name="color-scheme" content="light dark" />
   <script src="theme.js"></script>
   <link rel="stylesheet" href="styles.css" />
@@ -17,8 +17,8 @@
 
 <header>
   <div class="wrap">
-    <a class="logo" href="/"><span>⚒</span> MightyHammer</a>
-    <nav>
+    <a class="logo" href="/"><img src="images/mighty-hammer.svg" width="34" height="34" alt="" />MightyHammer</a>
+    <nav aria-label="Main">
       <a href="#games">Games</a>
       <a href="#about">About</a>
       <button class="theme-toggle" type="button" aria-label="Switch theme" hidden>
@@ -32,108 +32,57 @@
 <main class="wrap">
 
   <section class="hero">
-    <h1>Mobile games for every mood</h1>
-    <p>We're a small studio from Ukraine making games for iPhone and Android: from relaxing 3D coloring and a cozy idle farm to fast arcade puzzles, with helicopter action on the way.</p>
+    <h1>Mobile games for <span>every mood</span></h1>
+    <p>Made in Ukraine for iPhone and Android.</p>
   </section>
 
   <section id="games" class="games" aria-label="Our games">
 
     <article class="game">
-      <div class="game-cover reel" role="img" aria-label="Lanternfolk artwork and gameplay screenshots">
-        <div class="reel-track">
-          <img src="images/lanternfolk/00-feature.webp" width="1024" height="500" alt="" />
-          <img src="images/lanternfolk/01-fields.webp" width="293" height="520" alt="" />
-          <img src="images/lanternfolk/02-village.webp" width="293" height="520" alt="" />
-          <img src="images/lanternfolk/03-story.webp" width="293" height="520" alt="" />
-          <img src="images/lanternfolk/04-welcome-back.webp" width="293" height="520" alt="" />
-          <img src="images/lanternfolk/05-upgrade.webp" width="293" height="520" alt="" />
-          <img src="images/lanternfolk/06-jobs.webp" width="293" height="520" alt="" />
-          <img src="images/lanternfolk/07-star.webp" width="293" height="520" alt="" />
-          <img src="images/lanternfolk/08-choose-hero.webp" width="293" height="520" alt="" />
-          <!-- same images again, so the loop is seamless -->
-          <img src="images/lanternfolk/00-feature.webp" width="1024" height="500" alt="" aria-hidden="true" />
-          <img src="images/lanternfolk/01-fields.webp" width="293" height="520" alt="" aria-hidden="true" />
-          <img src="images/lanternfolk/02-village.webp" width="293" height="520" alt="" aria-hidden="true" />
-          <img src="images/lanternfolk/03-story.webp" width="293" height="520" alt="" aria-hidden="true" />
-          <img src="images/lanternfolk/04-welcome-back.webp" width="293" height="520" alt="" aria-hidden="true" />
-          <img src="images/lanternfolk/05-upgrade.webp" width="293" height="520" alt="" aria-hidden="true" />
-          <img src="images/lanternfolk/06-jobs.webp" width="293" height="520" alt="" aria-hidden="true" />
-          <img src="images/lanternfolk/07-star.webp" width="293" height="520" alt="" aria-hidden="true" />
-          <img src="images/lanternfolk/08-choose-hero.webp" width="293" height="520" alt="" aria-hidden="true" />
-        </div>
-      </div>
-      <div class="game-body">
-        <h2><a href="lanternfolk.html">Lanternfolk</a></h2>
-        <div class="game-meta">Cozy idle farm · Rated Everyone</div>
-        <p>Grow glowing crops, welcome odd neighbors and let the farm work while you rest.</p>
-        <a class="more" href="lanternfolk.html">More about Lanternfolk →</a>
-        <div class="stores">
-          <a class="store" href="https://play.google.com/store/apps/details?id=com.mightyhammer.lanternfolk" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20.5v-17c0-.83 1-.83 1.5-.43l15 8.5c.5.28.5 1.07 0 1.35l-15 8.5C3.5 21.83 3 21.33 3 20.5z"/></svg>
-            Google Play
-          </a>
-        </div>
+      <a class="game-link" href="lanternfolk.html">
+        <img class="game-cover" src="images/lanternfolk/00-feature.webp" width="360" height="200" alt="" />
+        <h2>Lanternfolk <span aria-hidden="true">→</span></h2>
+      </a>
+      <p>Grow glowing crops on a farm that keeps working while you sleep.</p>
+      <div class="stores">
+        <a class="store" href="https://play.google.com/store/apps/details?id=com.mightyhammer.lanternfolk" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3.5 12.1 12 3 20.6ZM4.2 2.1l12 6.8-3 2.2ZM4.2 21.9l9-9 3 2.2ZM14.4 12l3.1-2.5 3.2 1.8q1.1.7 0 1.4l-3.2 1.8Z"/></svg>
+          Google Play
+        </a>
       </div>
     </article>
 
     <article class="game">
-      <div class="game-cover paint" role="img" aria-label="Paint World">🎨</div>
-      <div class="game-body">
-        <h2>Paint World</h2>
-        <div class="game-meta">3D coloring · Rated 3+</div>
-        <p>Fill vibrant 3D worlds with color at your own pace. No timers, no pressure — just relaxing.</p>
-        <div class="stores">
-          <a class="store" href="https://apps.apple.com/ua/app/paint-world-colors-of-life/id1546455893" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
-            App Store
-          </a>
-          <a class="store" href="https://play.google.com/store/apps/details?id=com.mightyhammer.paintworld" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20.5v-17c0-.83 1-.83 1.5-.43l15 8.5c.5.28.5 1.07 0 1.35l-15 8.5C3.5 21.83 3 21.33 3 20.5z"/></svg>
-            Google Play
-          </a>
-        </div>
+      <img class="game-cover" src="images/paint-world/placeholder.svg" width="360" height="200" alt="" />
+      <h2>Paint World</h2>
+      <p>Bring 3D scenes to life, one brushstroke at a time. No timers.</p>
+      <div class="stores">
+        <a class="store" href="https://apps.apple.com/ua/app/paint-world-colors-of-life/id1546455893" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+          App Store
+        </a>
+        <a class="store" href="https://play.google.com/store/apps/details?id=com.mightyhammer.paintworld" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3.5 12.1 12 3 20.6ZM4.2 2.1l12 6.8-3 2.2ZM4.2 21.9l9-9 3 2.2ZM14.4 12l3.1-2.5 3.2 1.8q1.1.7 0 1.4l-3.2 1.8Z"/></svg>
+          Google Play
+        </a>
       </div>
     </article>
 
     <article class="game">
-      <div class="game-cover reel" role="img" aria-label="CosmoStack artwork and gameplay screenshots">
-        <div class="reel-track">
-          <img src="images/cosmostack/00-artwork.webp" width="780" height="520" alt="" />
-          <img src="images/cosmostack/01-match-and-stack.webp" width="239" height="520" alt="" />
-          <img src="images/cosmostack/02-clear-the-line.webp" width="239" height="520" alt="" />
-          <img src="images/cosmostack/03-complete-missions.webp" width="239" height="520" alt="" />
-          <img src="images/cosmostack/04-build-your-colony.webp" width="239" height="520" alt="" />
-          <img src="images/cosmostack/05-restore-planets.webp" width="239" height="520" alt="" />
-          <img src="images/cosmostack/06-explore-the-galaxy.webp" width="239" height="520" alt="" />
-          <img src="images/cosmostack/07-crystallon-blue-nebula.webp" width="239" height="520" alt="" />
-          <img src="images/cosmostack/08-ionia-red-nebula.webp" width="239" height="520" alt="" />
-          <!-- same images again, so the loop is seamless -->
-          <img src="images/cosmostack/00-artwork.webp" width="780" height="520" alt="" aria-hidden="true" />
-          <img src="images/cosmostack/01-match-and-stack.webp" width="239" height="520" alt="" aria-hidden="true" />
-          <img src="images/cosmostack/02-clear-the-line.webp" width="239" height="520" alt="" aria-hidden="true" />
-          <img src="images/cosmostack/03-complete-missions.webp" width="239" height="520" alt="" aria-hidden="true" />
-          <img src="images/cosmostack/04-build-your-colony.webp" width="239" height="520" alt="" aria-hidden="true" />
-          <img src="images/cosmostack/05-restore-planets.webp" width="239" height="520" alt="" aria-hidden="true" />
-          <img src="images/cosmostack/06-explore-the-galaxy.webp" width="239" height="520" alt="" aria-hidden="true" />
-          <img src="images/cosmostack/07-crystallon-blue-nebula.webp" width="239" height="520" alt="" aria-hidden="true" />
-          <img src="images/cosmostack/08-ionia-red-nebula.webp" width="239" height="520" alt="" aria-hidden="true" />
-        </div>
-      </div>
-      <div class="game-body">
-        <h2><a href="cosmostack.html">CosmoStack</a></h2>
-        <div class="game-meta">Arcade puzzle · Rated 4+</div>
-        <p>Stack and match colorful blocks in outer space. Easy to pick up, satisfying to master.</p>
-        <a class="more" href="cosmostack.html">More about CosmoStack →</a>
-        <div class="stores">
-          <a class="store" href="https://apps.apple.com/ua/app/cosmostack-match-color-blocks/id1511382402" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
-            App Store
-          </a>
-          <a class="store" href="https://play.google.com/store/apps/details?id=com.MightyHammer.CosmoStack" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20.5v-17c0-.83 1-.83 1.5-.43l15 8.5c.5.28.5 1.07 0 1.35l-15 8.5C3.5 21.83 3 21.33 3 20.5z"/></svg>
-            Google Play
-          </a>
-        </div>
+      <a class="game-link" href="cosmostack.html">
+        <img class="game-cover" src="images/cosmostack/00-artwork.webp" width="360" height="200" alt="" />
+        <h2>CosmoStack <span aria-hidden="true">→</span></h2>
+      </a>
+      <p>Catch falling tiles and match colors to rebuild a galaxy.</p>
+      <div class="stores">
+        <a class="store" href="https://apps.apple.com/ua/app/cosmostack-match-color-blocks/id1511382402" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+          App Store
+        </a>
+        <a class="store" href="https://play.google.com/store/apps/details?id=com.MightyHammer.CosmoStack" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3.5 12.1 12 3 20.6ZM4.2 2.1l12 6.8-3 2.2ZM4.2 21.9l9-9 3 2.2ZM14.4 12l3.1-2.5 3.2 1.8q1.1.7 0 1.4l-3.2 1.8Z"/></svg>
+          Google Play
+        </a>
       </div>
     </article>
 
@@ -142,9 +91,10 @@
   <section aria-labelledby="in-development">
     <h2 id="in-development" class="section-title">In development</h2>
     <article class="game game-wide">
-      <img class="game-wide-art" src="images/storm-mantis/key-art.webp" width="1200" height="600" alt="An attack helicopter flying low over desert dunes at sunset" />
+      <a class="game-wide-art" href="storm-mantis.html">
+        <img src="images/storm-mantis/key-art.webp" width="1200" height="600" alt="Storm Mantis, an attack helicopter flying over the dunes at sunset" />
+      </a>
       <div class="game-body">
-        <span class="badge">In development</span>
         <h3><a href="storm-mantis.html">Storm Mantis</a></h3>
         <div class="game-meta">Top-down helicopter action · iOS and Android</div>
         <p>Fly an attack helicopter into hostile ground: destroy key targets, rescue people who need it, and make it back to the pad before your fuel and armour run out.</p>
@@ -158,9 +108,13 @@
     <p>MightyHammer is an indie studio built with care in Ukraine. Whatever the pace, we want every game to feel good in your hands: easy to pick up, satisfying to play and made to fit into a few spare minutes. Questions, feedback or partnership ideas? We'd love to hear from you.</p>
     <div class="about-links">
       <a class="store" href="mailto:mightyhammergames@gmail.com">Contact us</a>
+      <a class="store" href="https://www.facebook.com/profile.php?id=61596351950779" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12a10 10 0 1 0-11.56 9.88v-7H7.9V12h2.54V9.8c0-2.5 1.5-3.9 3.79-3.9 1.1 0 2.25.2 2.25.2v2.46h-1.27c-1.25 0-1.65.77-1.65 1.56V12h2.81l-.45 2.88h-2.36v7A10 10 0 0 0 22 12Z"/></svg>
+        Facebook
+      </a>
       <a class="store" href="https://www.youtube.com/@mightyhammer4427" target="_blank" rel="noopener">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.75 15.02V8.98L15.5 12l-5.75 3.02z"/></svg>
-        Watch on YouTube
+        YouTube
       </a>
     </div>
   </section>
@@ -171,6 +125,7 @@
   <div class="wrap">
     <span>© 2026 MightyHammer</span>
     <div class="footer-links">
+      <a href="https://www.facebook.com/profile.php?id=61596351950779" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12a10 10 0 1 0-11.56 9.88v-7H7.9V12h2.54V9.8c0-2.5 1.5-3.9 3.79-3.9 1.1 0 2.25.2 2.25.2v2.46h-1.27c-1.25 0-1.65.77-1.65 1.56V12h2.81l-.45 2.88h-2.36v7A10 10 0 0 0 22 12Z"/></svg> Facebook</a>
       <a href="https://www.youtube.com/@mightyhammer4427" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.75 15.02V8.98L15.5 12l-5.75 3.02z"/></svg> YouTube</a>
       <a href="privacy-policy.html">Privacy Policy</a>
     </div>

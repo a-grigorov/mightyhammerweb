@@ -5,20 +5,21 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>CosmoStack – MightyHammer</title>
   <meta name="description" content="CosmoStack is a fast arcade puzzle set among the stars. Catch, stack and clear colored tiles to restore a ruined galaxy. Free on iOS and Android." />
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚒️</text></svg>" />
+  <link rel="icon" type="image/svg+xml" href="images/mighty-hammer.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;700;800;900&amp;display=swap" rel="stylesheet" />
   <meta name="color-scheme" content="light dark" />
   <script src="theme.js"></script>
+  <script src="gallery.js" defer></script>
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
 
 <header>
   <div class="wrap">
-    <a class="logo" href="/"><span>⚒</span> MightyHammer</a>
-    <nav>
+    <a class="logo" href="/"><img src="images/mighty-hammer.svg" width="34" height="34" alt="" />MightyHammer</a>
+    <nav aria-label="Main">
       <a href="index.html#games">Games</a>
       <a href="index.html#about">About</a>
       <button class="theme-toggle" type="button" aria-label="Switch theme" hidden>
@@ -29,21 +30,20 @@
   </div>
 </header>
 
-<main>
+<main class="cosmostack">
 
   <section class="wrap game-hero">
     <div>
       <h1>CosmoStack</h1>
       <p class="tagline">Catch. Stack. Clear. Restore a galaxy.</p>
-      <p>CosmoStack is a fast arcade puzzle set among the stars. Colored tiles tumble down a glowing conveyor: catch them on your platform, drop them into the well and line up three of a kind to make them vanish. Every cleared line earns coins, and every coin helps bring a ruined planet back to life.</p>
-      <p>Easy to learn in a minute, hard to put down.</p>
+      <p>Catch falling tiles and line up three of a kind to clear them. Spend the coins you earn to bring ruined planets back to life.</p>
       <div class="stores">
         <a class="store" href="https://apps.apple.com/ua/app/cosmostack-match-color-blocks/id1511382402" target="_blank" rel="noopener">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
           App Store
         </a>
         <a class="store" href="https://play.google.com/store/apps/details?id=com.MightyHammer.CosmoStack" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20.5v-17c0-.83 1-.83 1.5-.43l15 8.5c.5.28.5 1.07 0 1.35l-15 8.5C3.5 21.83 3 21.33 3 20.5z"/></svg>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3.5 12.1 12 3 20.6ZM4.2 2.1l12 6.8-3 2.2ZM4.2 21.9l9-9 3 2.2ZM14.4 12l3.1-2.5 3.2 1.8q1.1.7 0 1.4l-3.2 1.8Z"/></svg>
           Google Play
         </a>
       </div>
@@ -51,29 +51,29 @@
     <img class="game-hero-art" src="images/cosmostack/00-artwork.webp" width="780" height="520" alt="CosmoStack logo with glowing neon tiles in front of a green planet" />
   </section>
 
-  <div class="wrap">
-    <div class="reel gallery" role="img" aria-label="CosmoStack screenshots: catching and stacking tiles, clearing lines, completing missions and building on Verdant Prime">
-      <div class="reel-track">
-        <img src="images/cosmostack/gallery/01-catch-and-stack.webp" width="405" height="880" alt="" />
-        <img src="images/cosmostack/gallery/02-clear-matching-tiles.webp" width="405" height="880" alt="" />
-        <img src="images/cosmostack/gallery/03-master-the-stack.webp" width="405" height="880" alt="" />
-        <img src="images/cosmostack/gallery/04-celebrate-the-clear.webp" width="405" height="880" alt="" />
-        <img src="images/cosmostack/gallery/05-complete-missions.webp" width="405" height="880" alt="" />
-        <img src="images/cosmostack/gallery/06-restore-verdant-prime.webp" width="405" height="880" alt="" />
-        <img src="images/cosmostack/gallery/07-power-your-colony.webp" width="405" height="880" alt="" />
-        <img src="images/cosmostack/gallery/08-build-the-lab.webp" width="405" height="880" alt="" />
-        <!-- same images again, so the loop is seamless -->
-        <img src="images/cosmostack/gallery/01-catch-and-stack.webp" width="405" height="880" alt="" aria-hidden="true" />
-        <img src="images/cosmostack/gallery/02-clear-matching-tiles.webp" width="405" height="880" alt="" aria-hidden="true" />
-        <img src="images/cosmostack/gallery/03-master-the-stack.webp" width="405" height="880" alt="" aria-hidden="true" />
-        <img src="images/cosmostack/gallery/04-celebrate-the-clear.webp" width="405" height="880" alt="" aria-hidden="true" />
-        <img src="images/cosmostack/gallery/05-complete-missions.webp" width="405" height="880" alt="" aria-hidden="true" />
-        <img src="images/cosmostack/gallery/06-restore-verdant-prime.webp" width="405" height="880" alt="" aria-hidden="true" />
-        <img src="images/cosmostack/gallery/07-power-your-colony.webp" width="405" height="880" alt="" aria-hidden="true" />
-        <img src="images/cosmostack/gallery/08-build-the-lab.webp" width="405" height="880" alt="" aria-hidden="true" />
+  <section class="wrap screenshots" aria-labelledby="screenshots-title">
+    <div class="gallery-heading">
+      <h2 id="screenshots-title">Screenshots</h2>
+      <div class="gallery-controls" hidden>
+        <button type="button" aria-label="Previous screenshot" aria-controls="screenshots" disabled>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 6-6 6 6 6"/></svg>
+        </button>
+        <button type="button" aria-label="Next screenshot" aria-controls="screenshots">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+        </button>
       </div>
     </div>
-  </div>
+    <div class="gallery" id="screenshots" tabindex="0" role="group" aria-label="Gameplay screenshots">
+      <img src="images/cosmostack/gallery/01-catch-and-stack.webp" width="405" height="880" alt="Catching tiles on the moving platform" loading="lazy" />
+      <img src="images/cosmostack/gallery/02-clear-matching-tiles.webp" width="405" height="880" alt="Clearing a line of matching tiles" loading="lazy" />
+      <img src="images/cosmostack/gallery/03-master-the-stack.webp" width="405" height="880" alt="Building a stack in the well" loading="lazy" />
+      <img src="images/cosmostack/gallery/04-celebrate-the-clear.webp" width="405" height="880" alt="Clearing several lines" loading="lazy" />
+      <img src="images/cosmostack/gallery/05-complete-missions.webp" width="405" height="880" alt="Mission objectives and rewards" loading="lazy" />
+      <img src="images/cosmostack/gallery/06-restore-verdant-prime.webp" width="405" height="880" alt="Restoring Verdant Prime" loading="lazy" />
+      <img src="images/cosmostack/gallery/07-power-your-colony.webp" width="405" height="880" alt="Powering the colony" loading="lazy" />
+      <img src="images/cosmostack/gallery/08-build-the-lab.webp" width="405" height="880" alt="Building a lab" loading="lazy" />
+    </div>
+  </section>
 
   <div class="wrap game-page">
 
@@ -167,7 +167,7 @@
           App Store
         </a>
         <a class="store" href="https://play.google.com/store/apps/details?id=com.MightyHammer.CosmoStack" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20.5v-17c0-.83 1-.83 1.5-.43l15 8.5c.5.28.5 1.07 0 1.35l-15 8.5C3.5 21.83 3 21.33 3 20.5z"/></svg>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3.5 12.1 12 3 20.6ZM4.2 2.1l12 6.8-3 2.2ZM4.2 21.9l9-9 3 2.2ZM14.4 12l3.1-2.5 3.2 1.8q1.1.7 0 1.4l-3.2 1.8Z"/></svg>
           Google Play
         </a>
       </div>
@@ -183,6 +183,7 @@
   <div class="wrap">
     <span>© 2026 MightyHammer</span>
     <div class="footer-links">
+      <a href="https://www.facebook.com/profile.php?id=61596351950779" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12a10 10 0 1 0-11.56 9.88v-7H7.9V12h2.54V9.8c0-2.5 1.5-3.9 3.79-3.9 1.1 0 2.25.2 2.25.2v2.46h-1.27c-1.25 0-1.65.77-1.65 1.56V12h2.81l-.45 2.88h-2.36v7A10 10 0 0 0 22 12Z"/></svg> Facebook</a>
       <a href="https://www.youtube.com/@mightyhammer4427" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.75 15.02V8.98L15.5 12l-5.75 3.02z"/></svg> YouTube</a>
       <a href="privacy-policy.html">Privacy Policy</a>
     </div>
