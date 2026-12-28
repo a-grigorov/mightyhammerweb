@@ -266,15 +266,17 @@ header nav a:hover::after, header nav a[aria-current]::after { transform: scaleX
 .upcoming h2, .studio h2 { margin: 12px 0 20px; font-size: clamp(2.4rem, 4vw, 3.85rem); }
 .upcoming .button { margin-top: 28px; background: white; color: var(--ink); }
 .studio {
+  --studio-gap: clamp(36px, 6.5vw, 100px);
   display: grid;
-  grid-template-columns: .95fr 1.05fr;
+  grid-template-columns: calc((100% - var(--studio-gap)) * .2375) minmax(0, 640px);
+  justify-content: center;
   align-items: center;
-  gap: clamp(36px, 6.5vw, 100px);
+  gap: var(--studio-gap);
   padding-block: var(--section-gap);
 }
-.portrait { width: 100%; height: 100%; aspect-ratio: 1.25; object-fit: cover; object-position: 60% 40%; border-radius: 28px; }
+.portrait { width: 100%; height: auto; aspect-ratio: 1.25; object-fit: cover; object-position: 60% 40%; border-radius: 14px; }
 .studio .eyebrow { color: var(--muted); }
-.studio p { color: var(--muted); font-size: clamp(1rem, 1.3vw, 1.2rem); margin-bottom: 16px; max-width: 510px; }
+.studio p { color: var(--muted); font-size: clamp(1rem, 1.3vw, 1.2rem); margin-bottom: 16px; }
 .contact { background: var(--ink); color: #fff; }
 .contact .wrap { padding-block: clamp(40px, 5vw, 76px); gap: 26px; }
 .contact p { color: #c9d0de; margin-top: 12px; }
@@ -595,8 +597,7 @@ footer a:hover { color: var(--text); text-decoration: underline; }
   .upcoming p { text-wrap: pretty; }
   .upcoming .button { min-height: 48px; margin-top: 22px; }
   .studio { grid-template-columns: 1fr; gap: 28px; }
-  .portrait { aspect-ratio: 1.4; border-radius: 22px; }
-  .studio p { max-width: none; }
+  .portrait { width: 50%; aspect-ratio: 1.4; border-radius: 11px; }
   .contact .button { font-size: .9375rem; padding-inline: 18px; gap: 6px; }
   .contact .arrow { width: 18px; }
   footer .wrap, .footer-links { justify-content: center; }
