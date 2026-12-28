@@ -3,122 +3,183 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>MightyHammer – Mobile Games Studio</title>
-  <meta name="description" content="MightyHammer is an indie studio from Ukraine making mobile games for iOS and Android, from relaxing 3D coloring and a cozy idle farm to fast arcade puzzles and helicopter action." />
-  <link rel="icon" type="image/svg+xml" href="images/mighty-hammer.svg" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;700;800;900&amp;display=swap" rel="stylesheet" />
+  <title>MightyHammer – Independent Mobile Games from Kyiv</title>
+  <meta name="description" content="Explore Lanternfolk, CatStack, CosmoStack and Paint World from MightyHammer, the one-person mobile game studio of Oleksii Hryhorov in Kyiv, Ukraine." />
+  <meta property="og:title" content="MightyHammer – Independent Mobile Games from Kyiv" />
+  <meta property="og:description" content="Meet the games and the developer behind MightyHammer." />
+  <meta property="og:image" content="https://mightyhammergames.com/images/lanternfolk/featured.webp" />
+  <link rel="icon" type="image/svg+xml" href="images/studio-mark.svg" />
+  <link rel="preload" href="fonts/outfit.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin />
   <meta name="color-scheme" content="light dark" />
   <script src="theme.js"></script>
+  <script src="navigation.js" defer></script>
   <link rel="stylesheet" href="styles.css" />
+  <script src="featured.js" defer></script>
 </head>
 <body>
 
-<header>
-  <div class="wrap">
-    <a class="logo" href="/"><img src="images/mighty-hammer.svg" width="34" height="34" alt="" />MightyHammer</a>
-    <nav aria-label="Main">
+<header id="home">
+  <div class="wrap masthead">
+    <a class="logo" href="#home"><img src="images/studio-mark.svg" width="44" height="44" alt="" />MightyHammer</a>
+    <nav id="main-nav" aria-label="Main">
+      <a href="#home" aria-current="page">Home</a>
       <a href="#games">Games</a>
-      <a href="#about">About</a>
+      <a href="#about">Studio</a>
+      <a class="mobile-contact" href="#contact">Get in touch <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+    </nav>
+    <div class="header-actions">
       <button class="theme-toggle" type="button" aria-label="Switch theme" hidden>
         <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
         <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v2.5M12 20v2.5M4.6 4.6l1.8 1.8M17.6 17.6l1.8 1.8M1.5 12H4M20 12h2.5M4.6 19.4l1.8-1.8M17.6 6.4l1.8-1.8"/></svg>
       </button>
-    </nav>
+      <a class="button contact-link" href="#contact">Get in touch <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+      <button class="menu-toggle" type="button" aria-label="Menu" aria-controls="main-nav" aria-expanded="false" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+    </div>
   </div>
 </header>
 
-<main class="wrap">
-
-  <section class="hero">
-    <h1>Mobile games for <span>every mood</span></h1>
-    <p>Made in Ukraine for iPhone and Android.</p>
+<main>
+  <h1 class="sr-only">MightyHammer independent mobile game studio</h1>
+  <section class="featured" aria-roledescription="carousel" aria-label="Featured games">
+    <div class="slides" aria-live="polite" aria-atomic="true">
+      <article class="slide lanternfolk" aria-label="Lanternfolk" aria-roledescription="slide">
+        <img class="scene" src="images/lanternfolk/featured.webp" width="2042" height="770" alt="Wick carries a lantern alongside Puff, a little red dragon, on a path through the farm." fetchpriority="high" />
+        <div class="wrap slide-inner">
+          <div class="eyebrow"><svg width="23" height="23" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M10.5 2.5c.3-1.1 1.7-1.1 2 0 1.3 5.6 3.7 8 9 9.3 1.2.3 1.2 1.8 0 2-5.3 1.2-7.7 3.8-9 9.1-.3 1.2-1.7 1.2-2 0-1.4-5.3-3.7-7.9-9-9.1-1.2-.2-1.2-1.7 0-2 5.3-1.3 7.6-3.7 9-9.3Z"/><path d="M20 0c.6 2.5 1.4 3.4 4 4-2.6.6-3.4 1.4-4 4-.6-2.6-1.5-3.4-4-4 2.5-.6 3.4-1.5 4-4Z"/></svg> Featured game</div>
+          <h2>Lanternfolk</h2>
+          <p>Grow glowing crops and make unlikely friends on a cozy underground farm.</p>
+          <div class="actions">
+            <a class="button primary" href="lanternfolk.html">Explore game <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+            <a class="play-link" href="https://play.google.com/store/apps/details?id=com.mightyhammer.lanternfolk" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3.5 12.1 12 3 20.6ZM4.2 2.1l12 6.8-3 2.2ZM4.2 21.9l9-9 3 2.2ZM14.4 12l3.1-2.5 3.2 1.8q1.1.7 0 1.4l-3.2 1.8Z"/></svg> Google Play</a>
+          </div>
+        </div>
+      </article>
+      <article class="slide catstack" aria-label="CatStack" aria-roledescription="slide" hidden>
+        <img class="scene" src="images/catstack/featured.webp" width="2022" height="778" alt="" />
+        <div class="wrap slide-inner">
+          <div class="eyebrow"><svg width="23" height="23" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M10.5 2.5c.3-1.1 1.7-1.1 2 0 1.3 5.6 3.7 8 9 9.3 1.2.3 1.2 1.8 0 2-5.3 1.2-7.7 3.8-9 9.1-.3 1.2-1.7 1.2-2 0-1.4-5.3-3.7-7.9-9-9.1-1.2-.2-1.2-1.7 0-2 5.3-1.3 7.6-3.7 9-9.3Z"/><path d="M20 0c.6 2.5 1.4 3.4 4 4-2.6.6-3.4 1.4-4 4-.6-2.6-1.5-3.4-4-4 2.5-.6 3.4-1.5 4-4Z"/></svg> Featured game</div>
+          <h2>CatStack</h2>
+          <p>Catch cats on a cushion, line up three of a kind and decorate their rooms.</p>
+          <div class="actions">
+            <a class="button primary" href="catstack.html">Explore game <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+            <a class="play-link" href="https://play.google.com/store/apps/details?id=com.mightyhammer.catstack" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3.5 12.1 12 3 20.6ZM4.2 2.1l12 6.8-3 2.2ZM4.2 21.9l9-9 3 2.2ZM14.4 12l3.1-2.5 3.2 1.8q1.1.7 0 1.4l-3.2 1.8Z"/></svg> Google Play</a>
+          </div>
+        </div>
+      </article>
+      <article class="slide cosmostack" aria-label="CosmoStack" aria-roledescription="slide" hidden>
+        <img class="scene" src="images/cosmostack/featured.webp" width="2021" height="778" alt="A smiling astronaut places a blue tile on a stack in orbit above Verdant Prime." />
+        <div class="wrap slide-inner">
+          <div class="eyebrow"><svg width="23" height="23" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M10.5 2.5c.3-1.1 1.7-1.1 2 0 1.3 5.6 3.7 8 9 9.3 1.2.3 1.2 1.8 0 2-5.3 1.2-7.7 3.8-9 9.1-.3 1.2-1.7 1.2-2 0-1.4-5.3-3.7-7.9-9-9.1-1.2-.2-1.2-1.7 0-2 5.3-1.3 7.6-3.7 9-9.3Z"/><path d="M20 0c.6 2.5 1.4 3.4 4 4-2.6.6-3.4 1.4-4 4-.6-2.6-1.5-3.4-4-4 2.5-.6 3.4-1.5 4-4Z"/></svg> Featured game</div>
+          <h2>CosmoStack</h2>
+          <p>Catch falling tiles and match their colors to bring a galaxy back to life.</p>
+          <div class="actions">
+            <a class="button primary" href="cosmostack.html">Explore game <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+            <a class="play-link" href="https://play.google.com/store/apps/details?id=com.MightyHammer.CosmoStack" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3.5 12.1 12 3 20.6ZM4.2 2.1l12 6.8-3 2.2ZM4.2 21.9l9-9 3 2.2ZM14.4 12l3.1-2.5 3.2 1.8q1.1.7 0 1.4l-3.2 1.8Z"/></svg> Google Play</a>
+          </div>
+        </div>
+      </article>
+    </div>
+    <div class="wrap feature-controls" hidden>
+      <button type="button" aria-label="Previous game"><svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
+      <button type="button" aria-label="Next game"><svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
+      <div class="pagination" role="group" aria-label="Choose a game">
+        <button type="button" aria-label="Show Lanternfolk" aria-current="true"></button>
+        <button type="button" aria-label="Show CatStack"></button>
+        <button type="button" aria-label="Show CosmoStack"></button>
+      </div>
+    </div>
   </section>
 
-  <section id="games" class="games" aria-label="Our games">
-
-    <article class="game">
-      <a class="game-link" href="lanternfolk.html">
-        <img class="game-cover" src="images/lanternfolk/00-feature.webp" width="360" height="200" alt="" />
-        <h2>Lanternfolk <span aria-hidden="true">→</span></h2>
+  <section class="wrap catalog" id="games" aria-labelledby="catalog-title">
+    <div class="section-heading">
+      <h2 id="catalog-title">All games<svg class="rays" viewBox="0 0 36 36" aria-hidden="true"><path d="M6 18 9 5M16 22 29 10M20 31l12-2"/></svg></h2>
+      <a class="text-link" href="https://play.google.com/store/apps/dev?id=5372366825097386625" target="_blank" rel="noopener"><span><span class="long-label">View all on </span>Google Play</span> <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+    </div>
+    <div class="game-grid">
+      <a class="game" href="catstack.html">
+        <div class="cover catstack">
+          <img src="images/catstack/featured.webp" alt="" width="2022" height="778" />
+        </div>
+        <div class="game-caption">
+          <div>
+            <h3>CatStack</h3>
+            <p>Cozy puzzle</p>
+          </div>
+          <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>
+        </div>
       </a>
-      <p>Grow glowing crops on a farm that keeps working while you sleep.</p>
-      <div class="stores">
-        <a class="store" href="https://play.google.com/store/apps/details?id=com.mightyhammer.lanternfolk" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3.5 12.1 12 3 20.6ZM4.2 2.1l12 6.8-3 2.2ZM4.2 21.9l9-9 3 2.2ZM14.4 12l3.1-2.5 3.2 1.8q1.1.7 0 1.4l-3.2 1.8Z"/></svg>
-          Google Play
-        </a>
-      </div>
-    </article>
-
-    <article class="game">
-      <img class="game-cover" src="images/paint-world/placeholder.svg" width="360" height="200" alt="" />
-      <h2>Paint World</h2>
-      <p>Bring 3D scenes to life, one brushstroke at a time. No timers.</p>
-      <div class="stores">
-        <a class="store" href="https://apps.apple.com/ua/app/paint-world-colors-of-life/id1546455893" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
-          App Store
-        </a>
-        <a class="store" href="https://play.google.com/store/apps/details?id=com.mightyhammer.paintworld" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3.5 12.1 12 3 20.6ZM4.2 2.1l12 6.8-3 2.2ZM4.2 21.9l9-9 3 2.2ZM14.4 12l3.1-2.5 3.2 1.8q1.1.7 0 1.4l-3.2 1.8Z"/></svg>
-          Google Play
-        </a>
-      </div>
-    </article>
-
-    <article class="game">
-      <a class="game-link" href="cosmostack.html">
-        <img class="game-cover" src="images/cosmostack/00-artwork.webp" width="360" height="200" alt="" />
-        <h2>CosmoStack <span aria-hidden="true">→</span></h2>
+      <a class="game" href="lanternfolk.html">
+        <div class="cover lanternfolk">
+          <img src="images/lanternfolk/cover.webp" alt="" width="900" height="675" />
+        </div>
+        <div class="game-caption">
+          <div>
+            <h3>Lanternfolk</h3>
+            <p>Idle farming</p>
+          </div>
+          <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>
+        </div>
       </a>
-      <p>Catch falling tiles and match colors to rebuild a galaxy.</p>
-      <div class="stores">
-        <a class="store" href="https://apps.apple.com/ua/app/cosmostack-match-color-blocks/id1511382402" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
-          App Store
-        </a>
-        <a class="store" href="https://play.google.com/store/apps/details?id=com.MightyHammer.CosmoStack" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3.5 12.1 12 3 20.6ZM4.2 2.1l12 6.8-3 2.2ZM4.2 21.9l9-9 3 2.2ZM14.4 12l3.1-2.5 3.2 1.8q1.1.7 0 1.4l-3.2 1.8Z"/></svg>
-          Google Play
-        </a>
-      </div>
-    </article>
-
-  </section>
-
-  <section aria-labelledby="in-development">
-    <h2 id="in-development" class="section-title">In development</h2>
-    <article class="game game-wide">
-      <a class="game-wide-art" href="storm-mantis.html">
-        <img src="images/storm-mantis/key-art.webp" width="1200" height="600" alt="Storm Mantis, an attack helicopter flying over the dunes at sunset" />
+      <a class="game" href="cosmostack.html">
+        <div class="cover cosmostack">
+          <img src="images/cosmostack/cover.webp" alt="" width="1536" height="1024" />
+        </div>
+        <div class="game-caption">
+          <div>
+            <h3>CosmoStack</h3>
+            <p>Arcade puzzle</p>
+          </div>
+          <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>
+        </div>
       </a>
-      <div class="game-body">
-        <h3><a href="storm-mantis.html">Storm Mantis</a></h3>
-        <div class="game-meta">Top-down helicopter action · iOS and Android</div>
-        <p>Fly an attack helicopter into hostile ground: destroy key targets, rescue people who need it, and make it back to the pad before your fuel and armour run out.</p>
-        <a class="more" href="storm-mantis.html">More about Storm Mantis →</a>
-      </div>
-    </article>
-  </section>
-
-  <section id="about" class="about">
-    <h2>About us</h2>
-    <p>MightyHammer is an indie studio built with care in Ukraine. Whatever the pace, we want every game to feel good in your hands: easy to pick up, satisfying to play and made to fit into a few spare minutes. Questions, feedback or partnership ideas? We'd love to hear from you.</p>
-    <div class="about-links">
-      <a class="store" href="mailto:mightyhammergames@gmail.com">Contact us</a>
-      <a class="store" href="https://www.facebook.com/profile.php?id=61596351950779" target="_blank" rel="noopener">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12a10 10 0 1 0-11.56 9.88v-7H7.9V12h2.54V9.8c0-2.5 1.5-3.9 3.79-3.9 1.1 0 2.25.2 2.25.2v2.46h-1.27c-1.25 0-1.65.77-1.65 1.56V12h2.81l-.45 2.88h-2.36v7A10 10 0 0 0 22 12Z"/></svg>
-        Facebook
-      </a>
-      <a class="store" href="https://www.youtube.com/@mightyhammer4427" target="_blank" rel="noopener">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.75 15.02V8.98L15.5 12l-5.75 3.02z"/></svg>
-        YouTube
+      <a class="game" href="paint-world.html">
+        <div class="cover paint-world">
+          <img src="images/paint-world/placeholder.svg" alt="" width="360" height="200" />
+        </div>
+        <div class="game-caption">
+          <div>
+            <h3>Paint World</h3>
+            <p>3D coloring</p>
+          </div>
+          <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>
+        </div>
       </a>
     </div>
   </section>
 
+  <section class="wrap upcoming" aria-labelledby="upcoming-title">
+    <img class="scene" width="1200" height="600" loading="lazy" src="images/storm-mantis/key-art.webp" alt="An attack helicopter flying low over the dunes at sunset" />
+    <div class="upcoming-inner">
+      <div class="eyebrow"><svg width="23" height="23" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M10.5 2.5c.3-1.1 1.7-1.1 2 0 1.3 5.6 3.7 8 9 9.3 1.2.3 1.2 1.8 0 2-5.3 1.2-7.7 3.8-9 9.1-.3 1.2-1.7 1.2-2 0-1.4-5.3-3.7-7.9-9-9.1-1.2-.2-1.2-1.7 0-2 5.3-1.3 7.6-3.7 9-9.3Z"/><path d="M20 0c.6 2.5 1.4 3.4 4 4-2.6.6-3.4 1.4-4 4-.6-2.6-1.5-3.4-4-4 2.5-.6 3.4-1.5 4-4Z"/></svg> In development</div>
+      <h2 id="upcoming-title">Storm Mantis</h2>
+      <p>Fly low over the salt flats, rescue hostages and get back to base before your fuel runs out.</p>
+      <a class="button" href="storm-mantis.html">Preview game <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+    </div>
+  </section>
+
+  <section class="wrap studio" id="about" aria-labelledby="studio-title">
+    <img class="portrait" src="images/oleksii-hryhorov.webp" width="1440" height="961" loading="lazy" alt="Oleksii Hryhorov, the developer behind MightyHammer" />
+    <div>
+      <div class="eyebrow">The studio</div>
+      <h2 id="studio-title">Hi, I’m Oleksii Hryhorov.</h2>
+      <p>MightyHammer is my one-person mobile game studio in Kyiv, Ukraine. I’ve been making games since 2012.</p>
+      <p>I’ve published four games so far, with more in the works. If you’ve played one, I’d love to hear which moment stuck with you.</p>
+      <a class="text-link" href="https://www.facebook.com/profile.php?id=61596351950779" target="_blank" rel="noopener">Follow development <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+    </div>
+  </section>
+
+  <section id="contact" class="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div>
+        <h2 id="contact-title">Get in touch</h2>
+        <p>Have a question, a bug to report or an idea for a game?</p>
+      </div>
+      <a class="button primary" href="mailto:mightyhammergames@gmail.com">mightyhammergames@gmail.com <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+    </div>
+  </section>
 </main>
 
 <footer>
