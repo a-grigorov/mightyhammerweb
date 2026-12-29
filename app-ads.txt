@@ -1,46 +1,9 @@
 # app-ads.txt for MightyHammer
 # https://www.mightyhammergames.com/app-ads.txt
-# Last updated: 2026-12-18
+# Last updated: 2026-12-29
 
 # ---- Google AdMob (single Publisher ID for all platforms) ----
 google.com, pub-7362657972634345, DIRECT, f08c47fec0942fa0
 
-# ---- IronSource / Unity LevelPlay (separate App Key per platform) ----
-# Paint World - Android
-ironsource.com, 230f61725, DIRECT, f06a5f1f2f2e0f65
-ironsrc.com, 230f61725, DIRECT, f06a5f1f2f2e0f65
-# Paint World - iOS
-ironsource.com, 2105d233d, DIRECT, f06a5f1f2f2e0f65
-ironsrc.com, 2105d233d, DIRECT, f06a5f1f2f2e0f65
-# CosmoStack - iOS
-ironsource.com, 286779b7d, DIRECT, f06a5f1f2f2e0f65
-ironsrc.com, 286779b7d, DIRECT, f06a5f1f2f2e0f65
-# CosmoStack - Android
-ironsource.com, 28677d505, DIRECT, f06a5f1f2f2e0f65
-ironsrc.com, 28677d505, DIRECT, f06a5f1f2f2e0f65
-# Lanternfolk - Android
-ironsource.com, 2a81698d5, DIRECT, f06a5f1f2f2e0f65
-ironsrc.com, 2a81698d5, DIRECT, f06a5f1f2f2e0f65
-# CatStack - Android
-ironsource.com, 2a814cc95, DIRECT, f06a5f1f2f2e0f65
-ironsrc.com, 2a814cc95, DIRECT, f06a5f1f2f2e0f65
-
-# ---- Unity Ads (separate Game ID per platform) ----
-# Paint World - Android
-unity.com, 5804998, DIRECT, 96cabb5fbdde37a7
-unityads.unity3d.com, 5804998, DIRECT, 96cabb5fbdde37a7
-# Paint World - iOS
-unity.com, 5804999, DIRECT, 96cabb5fbdde37a7
-unityads.unity3d.com, 5804999, DIRECT, 96cabb5fbdde37a7
-# CosmoStack - iOS
-unity.com, 3562820, DIRECT, 96cabb5fbdde37a7
-unityads.unity3d.com, 3562820, DIRECT, 96cabb5fbdde37a7
-# CosmoStack - Android
-unity.com, 3562821, DIRECT, 96cabb5fbdde37a7
-unityads.unity3d.com, 3562821, DIRECT, 96cabb5fbdde37a7
-# Lanternfolk - Android
-unity.com, 6246189, DIRECT, 96cabb5fbdde37a7
-unityads.unity3d.com, 6246189, DIRECT, 96cabb5fbdde37a7
-# CatStack - Android
-unity.com, 6246183, DIRECT, 96cabb5fbdde37a7
-unityads.unity3d.com, 6246183, DIRECT, 96cabb5fbdde37a7
+# ---- IronSource / Unity LevelPlay (single Publisher ID for all games and platforms) ----
+ironsrc.com, 586741, DIRECT, 79929e88b2ba73bc
