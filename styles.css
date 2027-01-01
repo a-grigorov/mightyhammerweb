@@ -207,6 +207,13 @@ header nav a:hover::after, header nav a[aria-current]::after { transform: scaleX
 .actions .button { min-height: 55px; padding-inline: 27px; gap: 16px; font-size: 1.0625rem; }
 .play-link { gap: 8px; font-weight: 650; }
 .play-link svg { width: 23px; height: 23px; }
+.dual-store { gap: 20px; }
+@media (max-width: 1199px) {
+  .actions.dual-store { gap: 12px; }
+  .dual-store .play-link { width: 44px; border: 1px solid #ffffff80; border-radius: 50%; }
+  .dual-store .play-link:hover { color: var(--ink); background: white; }
+  .dual-store .play-link span { display: none; }
+}
 .feature-controls {
   position: absolute;
   inset: auto 0 clamp(28px, 3vw, 50px);
