@@ -4,6 +4,21 @@ const nav = document.getElementById('main-nav');
 const header = menu.closest('header');
 const mobile = window.matchMedia('(max-width: 760px)');
 
+// Only the homepage links to sections within the current document.
+const sectionLinks = [...nav.querySelectorAll('a[href^="#"]')];
+if (sectionLinks.length) {
+  function updateCurrentSection() {
+    const current = sectionLinks.find(link => link.hash === location.hash) || sectionLinks[0];
+    for (const link of sectionLinks) {
+      if (link === current) link.setAttribute('aria-current', 'location');
+      else link.removeAttribute('aria-current');
+    }
+  }
+
+  updateCurrentSection();
+  window.addEventListener('hashchange', updateCurrentSection);
+}
+
 function setMenuOpen(open) {
   menu.setAttribute('aria-expanded', String(open));
   nav.hidden = mobile.matches && !open;
