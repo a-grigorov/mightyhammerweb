@@ -11,7 +11,8 @@
   <meta name="color-scheme" content="light dark" />
   <script src="theme.js"></script>
   <script src="navigation.js" defer></script>
-  <link rel="stylesheet" href="styles.css" />
+  <script src="gallery.js" defer></script>
+  <link rel="stylesheet" href="styles.css?v=2" />
 </head>
 <body>
 
@@ -52,6 +53,28 @@
       </div>
     </div>
     <img class="game-hero-art" src="images/storm-mantis/key-art.webp" width="1200" height="600" alt="An attack helicopter flying low over desert dunes at sunset" />
+  </section>
+
+  <section class="wrap screenshots" aria-labelledby="screenshots-title">
+    <div class="gallery-heading">
+      <h2 id="screenshots-title">Screenshots</h2>
+      <div class="gallery-controls" hidden>
+        <button type="button" aria-label="Previous screenshot" aria-controls="screenshots" disabled>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 6-6 6 6 6"/></svg>
+        </button>
+        <button type="button" aria-label="Next screenshot" aria-controls="screenshots">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+        </button>
+      </div>
+    </div>
+    <div class="gallery landscape" id="screenshots" tabindex="0" role="group" aria-label="Gameplay screenshots">
+      <img src="images/storm-mantis/gallery/01-barge.webp" width="1280" height="720" alt="Flying towards a cargo barge beside a wooden jetty" loading="lazy" />
+      <img src="images/storm-mantis/gallery/02-airfield.webp" width="1280" height="720" alt="A gunship weaving between aircraft on the Sabkha Coast airfield" loading="lazy" />
+      <img src="images/storm-mantis/gallery/03-tanks.webp" width="1280" height="720" alt="Closing in on a tank outside a desert command post" loading="lazy" />
+      <img src="images/storm-mantis/gallery/04-base.webp" width="1280" height="720" alt="Approaching the helipad at the River Watch base" loading="lazy" />
+      <img src="images/storm-mantis/gallery/05-coast.webp" width="1280" height="720" alt="Flying over fishing boats along the shore of Sabkha Coast" loading="lazy" />
+      <img src="images/storm-mantis/gallery/06-bridge.webp" width="1280" height="720" alt="An armoured vehicle guarding the steel bridge across the river" loading="lazy" />
+    </div>
   </section>
 
   <div class="wrap game-page">

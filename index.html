@@ -6,7 +6,7 @@
   <title>MightyHammer – Independent Mobile Games from Kyiv</title>
   <meta name="description" content="Explore Lanternfolk, CatStack, CosmoStack and Paint World from MightyHammer, the one-person mobile game studio of Oleksii Hryhorov in Kyiv, Ukraine." />
   <meta property="og:title" content="MightyHammer – Independent Mobile Games from Kyiv" />
-  <meta property="og:description" content="Meet the games and the developer behind MightyHammer." />
+  <meta property="og:description" content="Meet the developer behind MightyHammer, play four mobile games and preview WolfHero and Storm Mantis." />
   <meta property="og:image" content="https://mightyhammergames.com/images/lanternfolk/featured.webp" />
   <link rel="icon" type="image/svg+xml" href="images/studio-mark.svg" />
   <link rel="preload" href="fonts/outfit.woff2" as="font" type="font/woff2" crossorigin />
@@ -14,7 +14,7 @@
   <meta name="color-scheme" content="light dark" />
   <script src="theme.js"></script>
   <script src="navigation.js?v=2" defer></script>
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles.css?v=2" />
   <script src="featured.js" defer></script>
 </head>
 <body id="home">
@@ -151,15 +151,23 @@
     </div>
   </section>
 
-  <section class="wrap upcoming" aria-labelledby="upcoming-title">
-    <img class="scene" width="1200" height="600" loading="lazy" src="images/storm-mantis/key-art.webp" alt="An attack helicopter flying low over the dunes at sunset" />
-    <div class="upcoming-inner">
+  <div class="wrap upcoming-grid">
+    <section class="upcoming storm-mantis" aria-labelledby="storm-mantis-title">
+      <img class="scene" width="1200" height="600" loading="lazy" src="images/storm-mantis/key-art.webp" alt="An attack helicopter flying low over the dunes at sunset" />
       <div class="eyebrow"><svg width="23" height="23" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M10.5 2.5c.3-1.1 1.7-1.1 2 0 1.3 5.6 3.7 8 9 9.3 1.2.3 1.2 1.8 0 2-5.3 1.2-7.7 3.8-9 9.1-.3 1.2-1.7 1.2-2 0-1.4-5.3-3.7-7.9-9-9.1-1.2-.2-1.2-1.7 0-2 5.3-1.3 7.6-3.7 9-9.3Z"/><path d="M20 0c.6 2.5 1.4 3.4 4 4-2.6.6-3.4 1.4-4 4-.6-2.6-1.5-3.4-4-4 2.5-.6 3.4-1.5 4-4Z"/></svg> In development</div>
-      <h2 id="upcoming-title">Storm Mantis</h2>
+      <h2 id="storm-mantis-title">Storm Mantis</h2>
       <p>Fly low over the salt flats, rescue hostages and get back to base before your fuel runs out.</p>
-      <a class="button" href="storm-mantis.html">Preview game <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
-    </div>
-  </section>
+      <a class="button" href="storm-mantis.html" aria-label="Preview game Storm Mantis">Preview game <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+    </section>
+
+    <section class="upcoming wolfhero" aria-labelledby="wolfhero-title">
+      <img class="scene" width="1540" height="660" loading="lazy" src="images/wolfhero/banner.webp" alt="A farmer and his werewolf form stand between a sunny pasture and a moonlit village" />
+      <div class="eyebrow"><svg width="23" height="23" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M10.5 2.5c.3-1.1 1.7-1.1 2 0 1.3 5.6 3.7 8 9 9.3 1.2.3 1.2 1.8 0 2-5.3 1.2-7.7 3.8-9 9.1-.3 1.2-1.7 1.2-2 0-1.4-5.3-3.7-7.9-9-9.1-1.2-.2-1.2-1.7 0-2 5.3-1.3 7.6-3.7 9-9.3Z"/><path d="M20 0c.6 2.5 1.4 3.4 4 4-2.6.6-3.4 1.4-4 4-.6-2.6-1.5-3.4-4-4 2.5-.6 3.4-1.5 4-4Z"/></svg> In development</div>
+      <h2 id="wolfhero-title">WolfHero</h2>
+      <p>Tend the farm by day and hunt as a werewolf by night. How long can you keep your secret?</p>
+      <a class="button" href="wolfhero.html" aria-label="Preview game WolfHero">Preview game <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+    </section>
+  </div>
 
   <section class="wrap studio" id="about" aria-labelledby="studio-title">
     <img class="portrait" src="images/oleksii-hryhorov.webp" width="1440" height="961" loading="lazy" alt="Oleksii Hryhorov, the developer behind MightyHammer" />
