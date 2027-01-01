@@ -3,16 +3,16 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>WolfHero – MightyHammer</title>
-  <meta name="description" content="Preview WolfHero, a mobile action RPG in development at MightyHammer. Work on the farm by day and hunt as a werewolf by night." />
+  <title>Harvest &amp; Howl – MightyHammer</title>
+  <meta name="description" content="Play Harvest &amp; Howl on Android. Tend your farm by day, hunt as a werewolf by night and keep your secret from the villagers." />
   <link rel="icon" type="image/svg+xml" href="images/studio-mark.svg" />
   <link rel="preload" href="fonts/outfit.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin />
   <meta name="color-scheme" content="light dark" />
   <script src="theme.js"></script>
   <script src="navigation.js" defer></script>
-  <script src="gallery.js" defer></script>
-  <link rel="stylesheet" href="styles.css?v=2" />
+  <script src="gallery.js?v=2" defer></script>
+  <link rel="stylesheet" href="styles.css?v=3" />
 </head>
 <body>
 
@@ -42,12 +42,14 @@
 
   <section class="wrap game-hero">
     <div>
-      <span class="badge">In development</span>
-      <h1>WolfHero</h1>
+      <h1>Harvest &amp; Howl</h1>
       <p class="tagline">Villager by day. Werewolf by night.</p>
       <p>The sheep you feed this morning will give you twice as much health if you hunt it tonight. Just make sure the neighbors never find out.</p>
       <div class="stores">
-        <a class="store" href="https://www.facebook.com/profile.php?id=61596351950779" target="_blank" rel="noopener">Follow development on Facebook</a>
+        <a class="store" href="https://play.google.com/store/apps/details?id=com.mightyhammer.wolfhero" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3.5 12.1 12 3 20.6ZM4.2 2.1l12 6.8-3 2.2ZM4.2 21.9l9-9 3 2.2ZM14.4 12l3.1-2.5 3.2 1.8q1.1.7 0 1.4l-3.2 1.8Z"/></svg>
+          Google Play
+        </a>
       </div>
     </div>
     <img class="game-hero-art" src="images/wolfhero/key-art.webp" width="1024" height="500" alt="A red-scarfed farmer holding wheat stands back to back with his axe-wielding wolf form" />
@@ -66,11 +68,11 @@
       </div>
     </div>
     <div class="gallery" id="screenshots" tabindex="0" role="group" aria-label="Gameplay screenshots">
-      <img src="images/wolfhero/gallery/01-night-hunt.webp" width="540" height="960" alt="A werewolf stalking a sheep near the village at night" loading="lazy" />
-      <img src="images/wolfhero/gallery/02-feeding.webp" width="540" height="960" alt="The farmer feeding a sheep beside his crops during the day" loading="lazy" />
-      <img src="images/wolfhero/gallery/03-dire-boar.webp" width="540" height="960" alt="A werewolf facing a Dire Boar in the forest" loading="lazy" />
-      <img src="images/wolfhero/gallery/04-iron-golem.webp" width="540" height="960" alt="Fighting the Iron Golem with a weapon in each hand" loading="lazy" />
-      <img src="images/wolfhero/gallery/05-mire-king.webp" width="540" height="960" alt="A showdown with the Mire King on his island in Blackmire" loading="lazy" />
+      <img src="images/wolfhero/gallery/01-night-hunt.webp" data-full="images/wolfhero/large/01-night-hunt.webp" width="540" height="960" alt="A werewolf stalking a sheep near the village at night" loading="lazy" />
+      <img src="images/wolfhero/gallery/02-feeding.webp" data-full="images/wolfhero/large/02-feeding.webp" width="540" height="960" alt="The farmer feeding a sheep beside his crops during the day" loading="lazy" />
+      <img src="images/wolfhero/gallery/03-dire-boar.webp" data-full="images/wolfhero/large/03-dire-boar.webp" width="540" height="960" alt="A werewolf facing a Dire Boar in the forest" loading="lazy" />
+      <img src="images/wolfhero/gallery/04-iron-golem.webp" data-full="images/wolfhero/large/04-iron-golem.webp" width="540" height="960" alt="Fighting the Iron Golem with a weapon in each hand" loading="lazy" />
+      <img src="images/wolfhero/gallery/05-mire-king.webp" data-full="images/wolfhero/large/05-mire-king.webp" width="540" height="960" alt="A showdown with the Mire King on his island in Blackmire" loading="lazy" />
     </div>
   </section>
 
@@ -95,14 +97,23 @@
     </section>
 
     <section>
-      <h2>Status</h2>
+      <h2>Game details</h2>
       <dl class="facts">
-        <div><dt>Platforms</dt><dd>iOS and Android (planned)</dd></div>
+        <div><dt>Platforms</dt><dd>Android on Google Play</dd></div>
         <div><dt>Genre</dt><dd>Action RPG</dd></div>
         <div><dt>Controls</dt><dd>One-handed, portrait mode</dd></div>
-        <div><dt>Stage</dt><dd>In development</dd></div>
-        <div><dt>Release</dt><dd>Not yet announced</dd></div>
+        <div><dt>Price</dt><dd>Free with ads and in-app purchases</dd></div>
       </dl>
+    </section>
+
+    <section class="get">
+      <h2>Get Harvest &amp; Howl</h2>
+      <div class="stores">
+        <a class="store" href="https://play.google.com/store/apps/details?id=com.mightyhammer.wolfhero" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3.5 12.1 12 3 20.6ZM4.2 2.1l12 6.8-3 2.2ZM4.2 21.9l9-9 3 2.2ZM14.4 12l3.1-2.5 3.2 1.8q1.1.7 0 1.4l-3.2 1.8Z"/></svg>
+          Google Play
+        </a>
+      </div>
       <a class="text-link back-link" href="index.html#games">All games <svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
     </section>
 
